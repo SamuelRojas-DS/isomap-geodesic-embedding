@@ -1,0 +1,6 @@
+numpy>=2.2
+scipy>=1.15
+scikit-learn>=1.6
+pandas>=2.2
+matplotlib>=3.9
+xlrd>=2.0
